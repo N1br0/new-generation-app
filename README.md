@@ -6,11 +6,7 @@ An Android app for a community organisation. It brings live audio and video stre
 
 ## Screenshots
 
-| Home (light) | Home (dark) |
-|:---:|:---:|
-| <img src="screenshots/01-home-light.png" width="260"> | <img src="screenshots/02-home-dark.png" width="260"> |
-
-**Media library**
+**Media library: the music and live-stream entries**
 
 <img src="screenshots/03-media-library.png" width="520">
 
