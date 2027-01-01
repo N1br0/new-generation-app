@@ -6,17 +6,14 @@ An Android app for a community organisation. It brings live audio and video stre
 
 ## Screenshots
 
-**Media library: the music and live-stream entries**
+<p align="center"><b>Media library: the music and live-stream entries</b><br>
+<img src="screenshots/03-media-library.png" width="520"></p>
 
-<img src="screenshots/03-media-library.png" width="520">
+<p align="center"><b>Songbook: the songs of the latest broadcast, each row with its own player</b><br>
+<img src="screenshots/04-songbook.png" width="340"></p>
 
-**Songbook: the songs of the latest broadcast, each row with its own player**
-
-<img src="screenshots/04-songbook.png" width="300">
-
-**Audio player: shuffle, previous, play, next and the queue**
-
-<img src="screenshots/05-player.png" width="520">
+<p align="center"><b>Audio player: shuffle, previous, play, next and the queue</b><br>
+<img src="screenshots/05-player.png" width="520"></p>
 
 ## What the app does
 
