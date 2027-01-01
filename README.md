@@ -10,6 +10,14 @@ An Android app for a community organisation. It brings live audio and video stre
 
 <img src="screenshots/03-media-library.png" width="520">
 
+**Songbook: the songs of the latest broadcast, each row with its own player**
+
+<img src="screenshots/04-songbook.png" width="300">
+
+**Audio player: shuffle, previous, play, next and the queue**
+
+<img src="screenshots/05-player.png" width="520">
+
 ## What the app does
 
 - **Live audio and video streaming**: a stream player in the app, plus a notification when a live stream starts.
