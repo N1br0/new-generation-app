@@ -14,14 +14,14 @@ An Android app for a community organisation. It brings live audio and video stre
 
 ## What the app does
 
-- **Live audio and video streaming** — a stream player in the app, plus a notification when a live stream starts.
-- **Media library** — recorded audio and video, browsable and playable in the app.
-- **Books** — in-app reading with saved bookmarks.
-- **Songbook** — songs with bookmarks and a built-in audio player.
-- **Locations** — each location with its address and schedule, a one-tap call action and a route action.
-- **Three languages** — Russian, Latvian and English, switchable inside the app.
-- **Light and dark themes** — the full interface in both, including the media and reading screens.
-- **No ads, no sign-up, no tracking** — nothing to register for, no advertising SDKs, and the Google Play data-safety declaration states that no data is collected and nothing is shared with third parties.
+- **Live audio and video streaming**: a stream player in the app, plus a notification when a live stream starts.
+- **Media library**: recorded audio and video, browsable and playable in the app.
+- **Books**: in-app reading with saved bookmarks.
+- **Songbook**: songs with bookmarks and a built-in audio player.
+- **Locations**: each location with its address and schedule, a one-tap call action and a route action.
+- **Three languages**: Russian, Latvian and English, switchable inside the app.
+- **Light and dark themes**: the full interface in both, including the media and reading screens.
+- **No ads, no sign-up, no tracking**: nothing to register for, no advertising SDKs, and the Google Play data-safety declaration states that no data is collected and nothing is shared with third parties.
 
 ## Tech
 
@@ -36,11 +36,11 @@ An Android app for a community organisation. It brings live audio and video stre
 
 A solo project, end to end:
 
-1. **Design** — the app's screens, navigation, icons and card layouts were designed first, and the visual language (purple brand colour, full-bleed imagery, large rounded cards) was carried across every section.
-2. **Development** — the screens were implemented against the organisation's content and streams, then iterated: layout, typography, loading states and the dark theme were reworked across versions.
-3. **Testing** — tested on physical Android devices, including both themes, all three languages and the live-stream notification.
-4. **Release** — prepared the store listing, screenshots, content rating and data-safety declarations, took the app through Google Play review, and shipped updates (production rollout in 178 countries).
-5. **Maintenance** — release management and updates through Google Play.
+1. **Design**: the app's screens, navigation, icons and card layouts were designed first, and the visual language (purple brand colour, full-bleed imagery, large rounded cards) was carried across every section.
+2. **Development**: the screens were implemented against the organisation's content and streams, then iterated: layout, typography, loading states and the dark theme were reworked across versions.
+3. **Testing**: tested on physical Android devices, including both themes, all three languages and the live-stream notification.
+4. **Release**: prepared the store listing, screenshots, content rating and data-safety declarations, took the app through Google Play review, and shipped updates (production rollout in 178 countries).
+5. **Maintenance**: release management and updates through Google Play.
 
 ## Links
 
