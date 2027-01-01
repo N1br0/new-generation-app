@@ -23,11 +23,15 @@ An Android app for a community organisation. It brings live audio and video stre
 
 ## Tech
 
-- **Platform:** Android, shipped as an app bundle (AAB) through Google Play, with a 100% rollout in 178 countries.
+- **Architecture:** a single-page app in plain HTML, CSS and JavaScript, with no framework. All the logic runs in JavaScript, and the same app is packaged for Android and iOS.
+- **App files:** `index.html` holds the app, `sw.js` is the service worker that gives offline access and updates, `skin.js` handles the visual theme, `manifest.json` makes it installable, and the content lives in separate JSON data files.
+- **Backend:** Cloudflare Workers in JavaScript (the `ngapp` Worker) serve the site and the backend. Push notifications run in a separate Worker, `ng-push`.
+- **Android:** a Trusted Web Activity wrapper, so the app runs Chrome inside the package, with no Kotlin or Java code. Shipped through Google Play as an app bundle (AAB), 100% rollout in 178 countries.
+- **iOS:** a small Swift wrapper around WKWebView, generated with PWABuilder and then customised (Firebase removed). It opens the same site.
+- **One codebase:** a change is deployed once to Cloudflare and appears in the web, Android and iOS apps at the same time, with no new store release.
 - **Interface:** a custom design system (cards, full-bleed imagery, a purple brand palette), built out screen by screen rather than assembled from a UI kit.
 - **Localisation:** Russian, Latvian and English, with the language switch in the top bar of every screen.
 - **Theming:** light and dark variants of every screen.
-- **Content:** live streams, audio and video recordings, books, songs and location details are delivered from the organisation's own web infrastructure; there is no user account system.
 - **Privacy:** no sign-up, no analytics or advertising SDKs, no tracking.
 
 ## How it was built
