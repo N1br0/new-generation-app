@@ -4,6 +4,14 @@ An Android app for a community organisation. It brings live audio and video stre
 
 **Live on Google Play:** https://play.google.com/store/apps/details?id=lv.ng.app
 
+## Screenshots
+
+| Home (light) | Home (dark) | Media library |
+|:---:|:---:|:---:|
+| <img src="screenshots/01-home-light.png" width="240"> | <img src="screenshots/02-home-dark.png" width="240"> | <img src="screenshots/03-media-library.png" width="240"> |
+| **Books** | **Locations** | **About** |
+| <img src="screenshots/04-books.png" width="240"> | <img src="screenshots/05-locations.png" width="240"> | <img src="screenshots/06-about.png" width="240"> |
+
 ## What the app does
 
 - **Live audio and video streaming** — a stream player in the app, plus a notification when a live stream starts.
@@ -18,7 +26,7 @@ An Android app for a community organisation. It brings live audio and video stre
 ## Tech
 
 - **Platform:** Android, shipped as an app bundle (AAB) through Google Play, with a 100% rollout in 178 countries.
-- **Interface:** a custom design system — cards, imagery and a purple brand palette — built out screen by screen rather than assembled from a UI kit.
+- **Interface:** a custom design system (cards, full-bleed imagery, a purple brand palette), built out screen by screen rather than assembled from a UI kit.
 - **Localisation:** Russian, Latvian and English, with the language switch in the top bar of every screen.
 - **Theming:** light and dark variants of every screen.
 - **Content:** live streams, audio and video recordings, books, songs and location details are delivered from the organisation's own web infrastructure; there is no user account system.
